@@ -1,5 +1,9 @@
 ### Path: 
 /users
+
+### Method: 
+Post
+
 ### Description:
 
 Registers a new user. This user will not be activated and can not login until activated.
