@@ -1,5 +1,5 @@
 ### #Navigation
 
 * [Home](https://github.com/PetDaycare/user-service/wiki)
-* **Api usage**
+* **How to use**
   * [test](https://github.com/PetDaycare/user-service/wiki)
