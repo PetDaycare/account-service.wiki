@@ -1,1 +1,0 @@
-Here you will soon find all endpoints and what they consume and produce.
