@@ -2,4 +2,5 @@
 
 * [Home](https://github.com/PetDaycare/user-service/wiki)
 * **How to use**
-  * [test](https://github.com/PetDaycare/user-service/wiki)
+  * [user](https://github.com/PetDaycare/user-service/wiki)
+    * [user](https://github.com/PetDaycare/user-service/wiki)
