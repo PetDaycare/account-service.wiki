@@ -1,6 +1,6 @@
 ### Paths: 
-/users
-/users/{userid}
+* /users
+* /users/{userid}
 
 ### Method: 
 Get
