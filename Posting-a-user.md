@@ -1,4 +1,3 @@
-## Post:
 ### Path: 
 /users
 ### Description:
