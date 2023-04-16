@@ -6,7 +6,8 @@ Post
 
 ### Description:
 
-Registers a new user. This user will not be activated and can not login until activated.
+verifies a users email. They will need the verification code sent to their email adress when they signed up. 
+Currently this email is sent from my private email adress. This will be changed later.
 
 ### Request Payload:
 
