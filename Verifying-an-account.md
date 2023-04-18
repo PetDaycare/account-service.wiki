@@ -1,12 +1,12 @@
 ### Path: 
-/users/verify
+/accounts/verify
 
 ### Method: 
 Post
 
 ### Description:
 
-verifies a users email. They will need the verification code sent to their email adress when they signed up. 
+Verifies a account email. They will need the verification code sent to their email adress when they signed up. 
 Currently this email is sent from my private email adress. This will be changed later.
 
 ### Request Payload:
