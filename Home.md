@@ -1,4 +1,4 @@
-Welcome to the user-service wiki!
+Welcome to the account-service wiki!
 
 Here you Will find information on how to deploy, maintain and consume this api.
 
