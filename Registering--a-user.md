@@ -23,9 +23,23 @@ Example:
 }
 ```
 
-### Response Payload:
-Empty
+### Responses:
 
+* Status code: 200
+  * Message: User successfully registered
+  * Payload: None.
+  * Meaning:  The user provided was successfully created in aws cognito. 
+              The user will have to verify their email in order to log in.
+
+* Status code: 400
+  * Message: Invalid Request
+  * Payload: None.
+  * Meaning:  There was an error registering the user to aws cognito. Probably fields missing or malformed values.
+
+* Status code: 409
+  * Message: A user with this email is already signed up.
+  * Payload: None.
+  * Meaning:  There was an error registering the user to aws cognito because the email adress used is already registered.
 
 
 
